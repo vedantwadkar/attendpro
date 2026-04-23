@@ -1,0 +1,8 @@
+Full Name:    [YOUR FULL NAME]
+Email:        [YOUR EMAIL]
+Phone:        [YOUR PHONE]
+GitHub:       https://github.com/[YOUR USERNAME]
+
+Most challenging part: Implementing the dual-token system for the Monitoring Officer role — 
+specifically ensuring the scoped token was validated separately from the standard JWT while 
+keeping the implementation simple and secure.
